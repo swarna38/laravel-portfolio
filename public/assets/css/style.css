@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+:root{
+    --bg-white: #FFFFFF;
+    --text-black: #1F2937;
+    --bg-success: #F1F5F9;
+    --color-light-blue: #956BF7;
+}
+.btn-primary{
+    background: var(--color-light-blue) !important;
+    border: none;
+}
+.btn-outline-primary{
+    border: 1px solid var(--color-light-blue);
+}
+.common-title{
+    color: var(--text-black);
+}
+/* navbar code  */
+.nav-background {
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+.nav-link{
+    font-size: 18px;
+    color: gray;
+}
+.nav-link:hover,
+.active,
+.learning-point{
+    color: var(--color-light-blue) !important;
+}
+
+/* hero section  */
+#carouselExampleCaptions, .carousel-inner{
+    height: 580px !important;
+}
+#hero .hero-content{
+    background: url("../img/hero-bg.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 550px;
+}
+/* ====about =====  */
+.about-section{
+    height: 520px;
+}
+.about-img img{
+    width: 100%;
+    height: 94%;
+}
+/* footer  */
+footer{
+    background: var(--text-black);
+}
+ 
